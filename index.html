@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristiane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card" id="card-principal">
+      <span class="tag">Funcionária destaque</span>
+      <h1>Cristiane</h1>
+      <h2>A melhor funcionária do Marcus</h2>
+
+      <p>
+        Cristiane é uma pessoa muito gente boa, daquelas que todo mundo gosta de ter por perto.
+        Sempre simpática, tranquila e com um coração enorme. Recentemente passou por um término,
+        e ainda costuma ter sonhos com o seu ex Zé Cabrito. Mesmo assim, continua sendo alguém leve,
+        parceira e cheia de boas energias. (As vezes...)
+      </p>
+
+      <p>
+        Tem TDAH e suspeita de leve autismo, o que faz parte da forma intensa e especial
+        com que ela vive, sente e se expressa. É doidinha, e muito ESPECIAL.
+      </p>
+       <p>
+        Ela tem um voyajão topzera
+      </p>
+
+      <button class="btn" onclick="mostrarIndisponivel()">Conhecer melhor</button>
+    </section>
+  </main>
+
+  <script>
+    function mostrarIndisponivel() {
+      document.body.innerHTML = `
+        <main class="container">
+          <section class="status-card">
+            <div class="status-icon">i</div>
+            <span class="status-label">Status atual</span>
+            <h1>Conexão indisponível no momento</h1>
+            <p>
+              Não foi possível estabelecer contato agora.
+              Tente novamente mais tarde.
+            </p>
+            <p class="status-note">
+              Cristiane está trabalhando no momento.
+            </p>
+            <button class="btn secondary" onclick="location.reload()">Tentar novamente</button>
+          </section>
+        </main>
+      `;
+    }
+  </script>
+</body>
+</html>
